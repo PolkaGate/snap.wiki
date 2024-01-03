@@ -4,7 +4,7 @@ To use Polkamask, you must first install Metamask and create your initial accoun
 
 After Metamask installation, manage your Polkadot ecosystem accounts and perform various transactions, such as fund transfers, staking, participating in crowdloans, and more, by visiting https://apps.polkagate.xyz/.
 
-Although the Metamask Snaps UI is currently limited, future updates will enhance its features. Currently, you can view your account's address and balance through the settings by clicking on the snap, opening its home page as show below. 
+Although the Metamask Snaps UI is currently limited, future updates will enhance its features. Currently, you can view your account's address and balance through the settings by clicking on the snap, opening its home page as shown below. 
 
 
 <img width="1728" alt="Screenshot 2024-01-04 at 2 52 38 at night" src="https://github.com/PolkaGate/polkaMask/assets/46442452/a68ffbfa-a799-4d41-937e-232329b1c35a"> 
