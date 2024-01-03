@@ -9,7 +9,7 @@ Although the Metamask Snaps UI is currently limited, future updates will enhance
 
 <img width="1728" alt="Screenshot 2024-01-04 at 2 52 38 at night" src="https://github.com/PolkaGate/polkaMask/assets/46442452/a68ffbfa-a799-4d41-937e-232329b1c35a"> 
 
-Polkamask in Metamask allows you to sign various transactions initiated by dapps like apps.polkagate.xyz. The example below demonstrates a staking popup in Polkamask, initiated by the dapp and requiring user approval. 
+Polkamask within Metamask enables you to sign diverse transactions initiated by dapps like apps.polkagate.xyz. The following example illustrates a staking popup in Polkamask, initiated by the dapp and necessitating user approval. Users should meticulously review the information presented in the popup, including the originating dapp, transaction action, and its parameter(s). After thorough verification, they can sign the transaction by clicking the 'approve' button. This action sends the signed transaction to the dapp for broadcasting onto the blockchain.
 
 
 <img width="1728" alt="Screenshot 2024-01-04 at 2 54 48 at night" src="https://github.com/PolkaGate/polkaMask/assets/46442452/596d8edb-4e9d-4dbc-8c5a-52629a44c02a">
