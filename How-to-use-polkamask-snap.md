@@ -6,7 +6,7 @@ After Metamask installation, manage your Polkadot ecosystem accounts and perform
 
 If users visit <a href="https://apps.polkagate.xyz/" target="_blank">apps.polkagate.xyz</a>, they will be prompted (as shown below) to connect with the PolkaMask snap and install it if not already installed.
 
-![image](https://github.com/PolkaGate/polkaMask/assets/46442452/73556343-9127-4461-be69-e7df647805d8)
+![image](https://github.com/PolkaGate/polkaMask/assets/46442452/80543201-db75-413e-bfee-c824f44ab508)
 
 The installation process prompts users with the necessary permissions required for enabling the PolkaMask snap on Metamask, as illustrated in the screenshots below:
 
