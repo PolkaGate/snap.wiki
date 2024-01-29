@@ -1,6 +1,6 @@
 **The Polkagate Snap** is a Metamask snap designed to enable Metamask to interact with tokens within the Polkadot ecosystem, including Polkadot, Kusama, and more.
 
-To use the snap, you must first install Metamask and create your initial account on Ethereum. This will generate a recovery phrase, which the the Polkagate snap will utilize to derive accounts for the Polkadot ecosystem.
+To use the snap, you must first install Metamask and create your initial account on Ethereum. This will generate a recovery phrase, which the Polkagate snap will utilize to derive accounts for the Polkadot ecosystem.
 
 After Metamask installation, manage your Polkadot ecosystem accounts and perform various transactions by installing the Polkagate snap. Users can install snaps by visiting the Metamask snap directory or each snap's specific dApp, which for the Polkagate snap the dapp address is https://apps.polkagate.xyz/ where users can manage transactions such as fund transfers, staking, participating in crowdloans, and more.
 
