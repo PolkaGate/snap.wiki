@@ -5,6 +5,6 @@
 
 Introducing the PolkaGate Snap, designed for seamless interaction with the Polkadot ecosystem—a prominent platform for cross-chain communication and scalability. Now, you can utilize your MetaMask wallet to effortlessly access Polkadot dApps and tokens.
 
-* To learn how to use the PolkaGate Snap, click on [how to use PolkaGate Snap?](https://github.com/PolkaGate/polkaMask/wiki/how-to-use-polkamask-snap)
-* If you're a dApp developer seeking to integrate the PolkaGate Snap into your application, please visit [how to integrate with PolkaGate Snap?](https://github.com/PolkaGate/polkaMask/wiki/How-to-integrate-with-PolkaMask-snap)
+* **To learn how to use the PolkaGate Snap, click on [how to use PolkaGate Snap?](https://github.com/PolkaGate/polkaMask/wiki/how-to-use-polkamask-snap)**
+* **If you're a dApp developer seeking to integrate the PolkaGate Snap into your application, please visit [how to integrate with PolkaGate Snap?](https://github.com/PolkaGate/polkaMask/wiki/How-to-integrate-with-PolkaMask-snap)**
 
