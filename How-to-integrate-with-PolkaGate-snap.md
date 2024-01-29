@@ -10,7 +10,7 @@ web3Enable('your-dapp-name').then((ext) => {
   console.log('All injected extensions:', ext);
 });
 
-web3Accounts().then((accounts) => {`
+web3Accounts().then((accounts) => {
   const accounts = accounts.find((account) => account.meta.source === ACCOUNT_META_SOURCE);
   console.info('Snap account(s):', accounts);
 });
