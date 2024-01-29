@@ -5,15 +5,15 @@ Below, you can find simple code illustrating these processes:
 
 `import { web3Accounts, web3Enable } from '@polkagate/extension-dapp';`
 
-`export const POLKAMASK_ACCOUNT_META_SOURCE = 'polkamask';`
+`export const ACCOUNT_META_SOURCE = 'polkagateSnap';`
 
 `web3Enable('your-dapp-name').then((ext) => {`
   `console.log('All injected extensions:', ext);`
 `});`
 
 `web3Accounts().then((accounts) => {`
-  `const polkamaskAccount = accounts.find((account) => account.meta.source === POLKAMASK_ACCOUNT_META_SOURCE);`
-  `console.info('Polkamask account:', polkamaskAccount);`
+  `const accounts = accounts.find((account) => account.meta.source === ACCOUNT_META_SOURCE);`
+  `console.info('Snap account(s):', accounts);`
 `});`
 
 This integration allows your dapp to interact seamlessly with the polkagate snap through the injected information within the window.
