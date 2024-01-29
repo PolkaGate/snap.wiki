@@ -1,4 +1,4 @@
-To connect with the injected Polkamask snap, add the [@polkagate/extension-dapp](https://www.npmjs.com/package/@polkagate/extension-dapp) package to your dapp. Then, use `web3Enable('your-app-name')` to fetch the injected extensions, including Polkamask. Afterward, you can access your Polkamask account by calling `web3Accounts()`. 
+To connect with the injected snap, add the [@polkagate/extension-dapp](https://www.npmjs.com/package/@polkagate/extension-dapp) package to your dapp. Then, use `web3Enable('your-app-name')` to fetch the injected extensions, including polkagate snap. Afterward, you can access your snap account(s) by calling `web3Accounts()`. 
 Below, you can find simple code illustrating these processes: 
 
 
@@ -16,5 +16,5 @@ Below, you can find simple code illustrating these processes:
   `console.info('Polkamask account:', polkamaskAccount);`
 `});`
 
-This integration allows your dapp to interact seamlessly with Polkamask through the injected information within the window.
+This integration allows your dapp to interact seamlessly with the polkagate snap through the injected information within the window.
 These are familiar calls if you've worked with other existing Polkadot ecosystem extensions. The rest remains the same.
