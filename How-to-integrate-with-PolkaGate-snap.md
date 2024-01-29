@@ -2,19 +2,18 @@ To connect with the injected snap, add the [@polkagate/extension-dapp](https://w
 Below, you can find simple code illustrating these processes: 
 
 
+```
+import { web3Accounts, web3Enable } from '@polkagate/extension-dapp';
+export const ACCOUNT_META_SOURCE = 'polkagateSnap';
 
-`import { web3Accounts, web3Enable } from '@polkagate/extension-dapp';`
+web3Enable('your-dapp-name').then((ext) => {
+  console.log('All injected extensions:', ext);
+});
 
-`export const ACCOUNT_META_SOURCE = 'polkagateSnap';`
-
-`web3Enable('your-dapp-name').then((ext) => {`
-  `console.log('All injected extensions:', ext);`
-`});`
-
-`web3Accounts().then((accounts) => {`
-  `const accounts = accounts.find((account) => account.meta.source === ACCOUNT_META_SOURCE);`
-  `console.info('Snap account(s):', accounts);`
-`});`
-
+web3Accounts().then((accounts) => {`
+  const accounts = accounts.find((account) => account.meta.source === ACCOUNT_META_SOURCE);
+  console.info('Snap account(s):', accounts);
+});
+```
 This integration allows your dapp to interact seamlessly with the polkagate snap through the injected information within the window.
 These are familiar calls if you've worked with other existing Polkadot ecosystem extensions. The rest remains the same.
