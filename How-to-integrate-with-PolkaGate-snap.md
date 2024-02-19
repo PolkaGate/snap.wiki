@@ -4,14 +4,13 @@ Below, you can find simple code illustrating these processes:
 
 ```
 import { web3Accounts, web3Enable } from '@polkagate/extension-dapp';
-export const ACCOUNT_META_SOURCE = 'polkagate-snap';
 
 web3Enable('your-dapp-name').then((ext) => {
   console.log('All injected extensions:', ext);
 });
 
 web3Accounts().then((accounts) => {
-  const accounts = accounts.find((account) => account.meta.source === ACCOUNT_META_SOURCE);
+  const accounts = accounts.find((account) => account.meta.source === 'polkagate-snap');
   console.info('Snap account(s):', accounts);
 });
 ```
