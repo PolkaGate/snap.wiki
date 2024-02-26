@@ -18,7 +18,7 @@ Certainly! You can utilize Polkagate apps within the snap to actively participat
 
  We take security seriously. PolkaGate Snap adheres to best practices and is an open-source software audited by Sayfer. Their security audit report is available [here](https://sayfer.io/audits/metamask-snap-audit-report-for-polkagate-snap/).
 
-### 6. Where Can I Ask My Other Questions?
+### 6. Where can I ask my other questions?
 
 We are always available to support our users. You can ask your questions on our social media platforms, which are available below:
 Element: https://matrix.to/#/#polkagate:matrix.org
