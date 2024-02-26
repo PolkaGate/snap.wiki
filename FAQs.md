@@ -21,5 +21,7 @@ Certainly! You can utilize Polkagate apps within the snap to actively participat
 ### 6. Where can I ask my other questions?
 
 We are always available to support our users. You can ask your questions on our social media platforms, which are available below:
+
 Element: https://matrix.to/#/#polkagate:matrix.org
+
 Discord: https://discord.gg/fyrZdnkz
